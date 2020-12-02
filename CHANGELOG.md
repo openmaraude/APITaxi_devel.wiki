@@ -1,6 +1,9 @@
-#
-
 # Changelog
+
+Terminologie utilisée dans le changelog : 
+
+* **applicatif chauffeur**: application utilisée par le chauffeur du taxi pour envoyer sa géolocalisation en temps réel à l'API le.taxi et répondre aux demandes de courses.
+* **applicatif client**: application utilisée par un client souhaitant commander un taxi.
 
 ## En cours de développement
 
