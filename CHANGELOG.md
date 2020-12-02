@@ -2,7 +2,7 @@
 
 * Réduction du timeout de la double confirmation
 
-L'applicatif client effectue une demande de course que le taxi accepte. Le statut de la course est `accepted_by_taxi`. Auparavant, l'applicatif client avait 60 secondes pour confirmer la demande du client. Suite aux demandes de plusieurs fournisseurs d'applicatif client, ce délai a été réduit à 20 secondes afin de ne pas faire patienter le taxi trop longtemps.
+L'applicatif client effectue une demande de course que le taxi accepte. Le statut de la course est `accepted_by_taxi`. Auparavant, l'applicatif client avait 60 secondes pour confirmer la demande du client. Suite aux demandes de plusieurs fournisseurs d'applicatif client, ce délai a été réduit à 20 secondes afin de ne pas faire patienter le taxi trop longtemps et d'augmenter la fiabilité de la prise en charge.
 
 # 02/12/2020
 
