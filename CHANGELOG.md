@@ -10,7 +10,7 @@ L'applicatif client effectue une demande de course que le taxi accepte. Le statu
 
 ## 02/12/2020
 
-### Applicatif client: ajout du paramètre `session_id` lors de la création d'une course
+#### Applicatif client: ajout du paramètre `session_id` lors de la création d'une course
 
 Un utilisateur souhaitant commander un taxi effectue une demande sur son applicatif client. Cet applicatif peut effectuer plusieurs requêtes à l'API le.taxi afin de trouver un taxi qui puisse répondre à la demande de course. On parle de "session" pour désigner toutes les requêtes effectuées pour répondre à la demande de l'utilisateur.
 
