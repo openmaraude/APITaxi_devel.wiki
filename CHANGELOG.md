@@ -1,0 +1,13 @@
+# En cours de développement
+
+# 02/12/2020
+
+* Applicatif client: ajout du paramètre `session_id` lors de la création d'une course
+
+Un utilisateur souhaitant commander un taxi effectue une demande sur son applicatif client. Cet applicatif peut effectuer plusieurs requêtes à l'API le.taxi afin de trouver un taxi qui puisse répondre à la demande de course. On parle de "session" pour désigner toutes les requêtes effectuées pour répondre à la demande de l'utilisateur.
+
+L'endpoint d'API `POST /hails` permet d'effectuer une demande de course. Cet appel nécessite plusieurs paramètres, dont l'identifiant du client effectuant la course. La réponse retournée contient un `session_id`. Les futurs appels à `POST /hails` pour ce client peuvent fournir ce même `session_id`.
+
+Si le `session_id` n'est pas fourni et qu'une demande de course a été effectuée par le client moins de cinq minutes auparavant, le `session_id` de la course précédente est retourné.
+
+Cet identifiant de session nous permet de créer des tableaux de bord.
