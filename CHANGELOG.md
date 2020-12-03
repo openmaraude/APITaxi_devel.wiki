@@ -4,7 +4,7 @@ Terminologie utilisée dans le changelog :
 
 * **applicatif chauffeur**: application utilisée par le chauffeur du taxi pour envoyer sa géolocalisation en temps réel à l'API le.taxi et répondre aux demandes de courses.
 * **applicatif client**: application utilisée par un client souhaitant commander un taxi.
-* **ZUPC**: Zone Unique de Prise en Charge, c'est à dire la zone sur laquelle un taxi est autorisé à prendre un client.
+* **ZUPC**: Zone Unique de Prise en Charge, c'est à dire la zone sur laquelle un taxi est autorisé à prendre un client sur la voie publique sans justifier d'une réservation préalable.
 
 ## En cours de développement
 
