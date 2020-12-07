@@ -6,9 +6,34 @@ Terminologie utilisée dans le changelog :
 * **applicatif client**: application utilisée par un client souhaitant commander un taxi.
 * **ZUPC**: Zone Unique de Prise en Charge, c'est à dire la zone sur laquelle un taxi est autorisé à prendre un client sur la voie publique sans justifier d'une réservation préalable.
 
-## En cours de développement
+## 07/12/2020
 
-...
+#### Suppression du changement automatique du statut d'un `hail` lors de la modification du statut d'un taxi
+
+Comme l'explique notre [documentation](https://console.api.taxi/documentation), un hail a le statut suivant (cette liste n'est pas exhaustive) : 
+
+* `received` lors de sa création
+* `received_by_operator` puis `received_by_taxi`
+* `accepted_by_taxi` si le taxi accepte la course
+* `accepted_by_customer` si le client accepte la course
+* `customer_on_board` lorsque le taxi déclare le client à bord
+* `finished` lorsque la course s'est terminée
+
+Le changement du statut du hail se fait par un `PUT /hails/:id`.
+
+En effectuant un `PUT /taxis/:id` on peut changer le statut d'un taxi, qui a une des valeurs suivantes :
+
+* `free` lorsque le taxi est en maraude et prêt à accepter des courses
+* `occupied` lorsque le taxi est "rouge" et n'est pas disposé à accepter des courses
+* `off` lorsque le taxi n'est pas en ligne
+
+Avant la modification apportée en production : 
+
+* lorsqu'un taxi avait une course en cours avec le statut `accepted_by_customer` et qu'une requête à `PUT /taxis/:id` était effectuée pour changer le statut du taxi de `free` à `occupied`, le statut du hail était automatiquement mis à `customer_on_board`.
+* lorsqu'un taxi avait une course en cours avec le statut `customer_on_board` et qu'une requête à `PUT /taxis/:id` était effectuée pour changer le statut du taxi de `occupied` à `free` ou `off`, le statut du hail était automatiquement changé à `finished`.
+
+La modification automatique du statut du hail après un changement du statut du taxi n'est plus d'actualité. Pour déclarer le client à bord, il faut désormais obligatoirement effectuer un `PUT /hails/:id` avec le statut `customer_on_board`, et avec le statut `finished` pour terminer la course.
+
 
 ## 04/12/2020
 
