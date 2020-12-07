@@ -6,6 +6,10 @@ Terminologie utilisée dans le changelog :
 * **applicatif client**: application utilisée par un client souhaitant commander un taxi.
 * **ZUPC**: Zone Unique de Prise en Charge, c'est à dire la zone sur laquelle un taxi est autorisé à prendre un client sur la voie publique sans justifier d'une réservation préalable.
 
+## Travail en cours
+
+[...]
+
 ## 07/12/2020
 
 #### Suppression du changement automatique du statut d'un `hail` lors de la modification du statut d'un taxi
