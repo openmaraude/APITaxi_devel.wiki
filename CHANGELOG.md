@@ -8,6 +8,10 @@ Terminologie utilisée dans le changelog :
 
 ## Travail en cours
 
+#### Création d'un type de compte "éditeur de logiciel"
+
+
+
 ## 08/12/2020
 
 #### Changement de `POST /vehicles`
