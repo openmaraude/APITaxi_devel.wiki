@@ -8,7 +8,11 @@ Terminologie utilisée dans le changelog :
 
 ## Travail en cours
 
-[...]
+## 08/12/2020
+
+#### Bugfix `POST /vehicles` : `model` et `constructor` peuvent désormais être `null`
+
+L'endpoint `POST /vehicles` accepte les paramètres optionnels `model` et `constructor`. Une erreur 500 était retournée dans le cas où ces valeurs étaient définies à `null`. Le problème a été corrigé.
 
 ## 07/12/2020
 
