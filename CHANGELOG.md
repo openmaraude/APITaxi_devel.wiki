@@ -1,4 +1,4 @@
-# Changelog
+***
 
 Terminologie utilisée dans le changelog : 
 
@@ -6,29 +6,30 @@ Terminologie utilisée dans le changelog :
 * **applicatif client**: application utilisée par un client souhaitant commander un taxi.
 * **ZUPC**: Zone Unique de Prise en Charge, c'est à dire la zone sur laquelle un taxi est autorisé à prendre un client sur la voie publique sans justifier d'une réservation préalable.
 
-## Travail en cours
+***
 
-#### Création d'un type de compte "éditeur de logiciel"
+# Travail en cours
+
+## Création d'un type de compte "éditeur de logiciel"
 
 
+# 08/12/2020
 
-## 08/12/2020
+## Changement de `POST /vehicles`
 
-#### Changement de `POST /vehicles`
-
-##### `model` et `constructor` peuvent désormais être `null`
+### `model` et `constructor` peuvent désormais être `null`
 
 L'endpoint `POST /vehicles` accepte les paramètres optionnels `model` et `constructor`. Une erreur 500 était retournée dans le cas où ces valeurs étaient définies à `null`. Le problème a été corrigé.
 
-##### Possibilité de modifier un véhicule
+### Possibilité de modifier un véhicule
 
 L'API le.taxi créée il y a plusieurs années s'approche du standard [REST](https://en.wikipedia.org/wiki/Representational_state_transfer) mais ne le suit pas complètement. Pour des raisons de rétro-compatibilité, il n'est plus possible de suivre le standard.
 
 L'endpoint `POST /vehicles` permet de créer un véhicule et retourne un code `HTTP/201` pour un nouveau véhicule créé. Si le véhicule existe déjà, `HTTP/200` est désormais retourné. Les paramètres spécifiés dans le `body` de la requête permettent désormais de modifier le véhicule : auparavant, ils étaient ignorés pour un véhicule existant.
 
-## 07/12/2020
+# 07/12/2020
 
-#### Suppression du changement automatique du statut d'un `hail` lors de la modification du statut d'un taxi
+## Suppression du changement automatique du statut d'un `hail` lors de la modification du statut d'un taxi
 
 Comme l'explique notre [documentation](https://console.api.taxi/documentation), un hail a le statut suivant (cette liste n'est pas exhaustive) : 
 
@@ -55,15 +56,15 @@ Avant la modification apportée en production :
 La modification automatique du statut du hail après un changement du statut du taxi n'est plus d'actualité. Pour déclarer le client à bord, il faut désormais obligatoirement effectuer un `PUT /hails/:id` avec le statut `customer_on_board`, et avec le statut `finished` pour terminer la course.
 
 
-## 04/12/2020
+# 04/12/2020
 
-#### Réduction du timeout de la double confirmation
+## Réduction du timeout de la double confirmation
 
 L'applicatif client effectue une demande de course que le taxi accepte. Le statut de la course est `accepted_by_taxi`. Auparavant, l'applicatif client avait 60 secondes pour confirmer la demande du client. Suite aux demandes de plusieurs fournisseurs d'applicatif client, ce délai a été réduit à 20 secondes afin de ne pas faire patienter le taxi trop longtemps et d'augmenter la fiabilité de la prise en charge.
 
-## 01/12/2020
+# 01/12/2020
 
-#### Applicatif client: ajout du paramètre `session_id` lors de la création d'une course
+## Applicatif client: ajout du paramètre `session_id` lors de la création d'une course
 
 Un utilisateur souhaitant commander un taxi effectue une demande sur son applicatif client. Cet applicatif peut effectuer plusieurs requêtes à l'API le.taxi afin de trouver un taxi qui puisse répondre à la demande de course. On parle de "session" pour désigner toutes les requêtes effectuées pour répondre à la demande de l'utilisateur.
 
