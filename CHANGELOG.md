@@ -10,9 +10,17 @@ Terminologie utilisée dans le changelog :
 
 ## 08/12/2020
 
-#### Bugfix `POST /vehicles` : `model` et `constructor` peuvent désormais être `null`
+#### Changement de `POST /vehicles`
+
+##### `model` et `constructor` peuvent désormais être `null`
 
 L'endpoint `POST /vehicles` accepte les paramètres optionnels `model` et `constructor`. Une erreur 500 était retournée dans le cas où ces valeurs étaient définies à `null`. Le problème a été corrigé.
+
+##### Possibilité de modifier un véhicule
+
+L'API le.taxi créée il y a plusieurs années s'approche du standard [REST](https://en.wikipedia.org/wiki/Representational_state_transfer) mais ne le suit pas complètement. Pour des raisons de rétro-compatibilité, il n'est plus possible de suivre le standard.
+
+L'endpoint `POST /vehicles` permet de créer un véhicule et retourne un code `HTTP/201` pour un nouveau véhicule créé. Si le véhicule existe déjà, `HTTP/200` est désormais retourné. Les paramètres spécifiés dans le `body` de la requête permettent désormais de modifier le véhicule : auparavant, ils étaient ignorés pour un véhicule existant.
 
 ## 07/12/2020
 
