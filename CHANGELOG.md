@@ -14,6 +14,12 @@ Terminologie utilisée dans le changelog :
 
 L'API dispose actuellement de deux types de comptes : "applicatif chauffeur" (ou "operateur") et "applicatif client" (ou "moteur"). Ces comptes peuvent être rattachés à un nouveau type de compte "éditeur de logiciel" afin d'en déléguer l'administration.
 
+# 10/12/2020
+
+## Bugfix de la console de développement
+
+Le menu *Intégration* de la [console de développement](https://console.dev.api.taxi) effectue des requêtes sur l'API. Les éventuelles erreurs retournées par celle-ci sont désormais affichées correctement, et ne génèrent plus une page d'erreur sur la console.
+
 # 08/12/2020
 
 ## Changement de `POST /vehicles`
