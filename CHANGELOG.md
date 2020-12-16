@@ -8,7 +8,7 @@ Terminologie utilisée dans le changelog :
 
 ***
 
-# 15/12/2020
+# 16/12/2020
 
 ## Création d'un type de compte "gestionnaire"
 
