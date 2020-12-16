@@ -14,6 +14,12 @@ Terminologie utilisée dans le changelog :
 
 L'API dispose actuellement de deux types de comptes : "applicatif chauffeur" (ou "operateur") et "applicatif client" (ou "moteur"). Ces comptes peuvent être rattachés à un nouveau type de compte "gestionnaire" afin d'en déléguer l'administration.
 
+## Changement de statut dans la fonctionnalité "intégration"
+
+Le menu "Intégration" de la [console de développement](https://console.dev.api.taxi) vous permet de simplement simuler un applicatif chauffeur ou un applicatif client afin de faciliter la création de votre application.
+
+Lorsque le statut de la course est *received_by_taxi*, l'API permet à l'applicatif client de changer le statut à *declined_by_customer*. La console web propose désormais cette action.
+
 # 10/12/2020
 
 ## Bugfix de la console de développement
