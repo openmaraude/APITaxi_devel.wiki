@@ -8,11 +8,11 @@ Terminologie utilisée dans le changelog :
 
 ***
 
-# Travail en cours
+# 15/12/2020
 
-## Création d'un type de compte "éditeur de logiciel"
+## Création d'un type de compte "gestionnaire"
 
-L'API dispose actuellement de deux types de comptes : "applicatif chauffeur" (ou "operateur") et "applicatif client" (ou "moteur"). Ces comptes peuvent être rattachés à un nouveau type de compte "éditeur de logiciel" afin d'en déléguer l'administration.
+L'API dispose actuellement de deux types de comptes : "applicatif chauffeur" (ou "operateur") et "applicatif client" (ou "moteur"). Ces comptes peuvent être rattachés à un nouveau type de compte "gestionnaire" afin d'en déléguer l'administration.
 
 # 10/12/2020
 
