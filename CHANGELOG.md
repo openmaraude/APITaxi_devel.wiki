@@ -10,7 +10,7 @@ Terminologie utilisée dans le changelog :
 
 # Travail en cours
 
-## Nettoyage de la base de données
+## Nettoyage de la base de données, correction des doublons
 
 Les endpoints suivants sont exposés aux applicatifs chauffeur : 
 
@@ -32,6 +32,10 @@ Nous avons effectué les changements suivants :
 * Suppression des données doublonnées : pour chaque ADS, chauffeur ou taxi, si il existe plusieurs entrées, on ne garde que celle créée en dernier, les doublons sont supprimés
 * Correction des données ayant une référence : pour chaque donnée référençant une donnée supprimée, on met à jour la référence vers la seule qui est gardée.
 
+Concrètement, les changements que vous pourriez remarquer : 
+
+* Je fais un `POST /drivers`, `POST /ads` ou `POST /taxi` : auparavant, pour les mêmes paramètres en entrée, j'avais possiblement un nouvel objet à chaque fois. Désormais, un nouvel objet est retourné.
+* En tant qu'applicatif client, je liste les courses avec `GET /hails`. Le `taxi_id` des courses a possiblement changé, si la course référençait un taxi qui a été supprimé.
 
 # 16/12/2020
 
