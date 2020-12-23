@@ -8,6 +8,31 @@ Terminologie utilisée dans le changelog :
 
 ***
 
+# Travail en cours
+
+## Nettoyage de la base de données
+
+Les endpoints suivants sont exposés aux applicatifs chauffeur : 
+
+* `POST /ads` pour créer un ADS
+* `POST /driver` pour créer un nouveau chauffeur
+* `POST /taxis` pour créer un nouveau taxi
+
+Chacun de ces endpoints retourne la resource si elle existe déjà.
+
+* un ADS existe déjà si une ADS a déjà été enregistrée par l'opérateur avec les mêmes `numero` et `insee`
+* un chauffeur existe déjà si un chauffeur a déjà été enregistrée par l'opérateur avec les mêmes `departement` et `professional_licence`
+* un taxi existe déjà si un taxi a déjà été enregistré par l'opérateur avec les mêmes `ads`, `vehicle` et `driver`
+
+Une ancienne version de l'API avait un bug, qui sous certaines conditions enregistrait un nouvel objet en base de données au lieu de retourner l'objet existant. Il était donc possible d'avoir deux ADS avec un identifiant différent, mais ayant le même `numero` et `insee`. La situation est similaire pour les chauffeurs et les taxis.
+
+Nous avons effectué les changements suivants : 
+
+* Correction du bug : on retourne toujours l'ADS, le chauffeur ou le taxi existant si il existe déjà
+* Suppression des données doublonnées : pour chaque ADS, chauffeur ou taxi, si il existe plusieurs entrées, on ne garde que celle créée en dernier, les doublons sont supprimés
+* Correction des données ayant une référence : pour chaque donnée référençant une donnée supprimée, on met à jour la référence vers la seule qui est gardée.
+
+
 # 16/12/2020
 
 ## Création d'un type de compte "gestionnaire"
