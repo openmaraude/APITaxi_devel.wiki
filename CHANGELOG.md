@@ -24,7 +24,7 @@ Chacun de ces endpoints retourne la resource si elle existe déjà.
 * un chauffeur existe déjà si un chauffeur a déjà été enregistrée par l'opérateur avec les mêmes `departement` et `professional_licence`
 * un taxi existe déjà si un taxi a déjà été enregistré par l'opérateur avec les mêmes `ads`, `vehicle` et `driver`
 
-Une ancienne version de l'API avait un bug, qui sous certaines conditions enregistrait un nouvel objet en base de données au lieu de retourner l'objet existant. Il était donc possible d'avoir deux ADS avec un identifiant différent, mais ayant le même `numero` et `insee`. La situation est similaire pour les chauffeurs et les taxis.
+Une ancienne version de l'API avait un bug. Sous certaines conditions, un nouvel objet était enregistré en base de données au lieu de retourner l'objet existant. Il était donc possible d'avoir deux ADS avec un identifiant différent, mais ayant le même `numero` et `insee`. La situation est similaire pour les chauffeurs et les taxis.
 
 Nous avons effectué les changements suivants : 
 
@@ -34,8 +34,8 @@ Nous avons effectué les changements suivants :
 
 Concrètement, les changements que vous pourriez remarquer : 
 
-* Je fais un `POST /drivers`, `POST /ads` ou `POST /taxi` : auparavant, pour les mêmes paramètres en entrée, j'avais possiblement un nouvel objet à chaque fois. Désormais, un nouvel objet est retourné.
-* En tant qu'applicatif client, je liste les courses avec `GET /hails`. Le `taxi_id` des courses a possiblement changé, si la course référençait un taxi qui a été supprimé.
+* Je fais un `POST /drivers`, `POST /ads` ou `POST /taxi` : auparavant, pour les mêmes paramètres en entrée, j'avais possiblement un nouvel objet à chaque fois. Désormais, l'objet existant est retourné.
+* En tant qu'applicatif client, je liste les courses avec `GET /hails`. Le `taxi_id` des courses a possiblement changé, si la course référençait un taxi qui a été supprimé, pour référencer le taxi avec l'identifiant créé le plus récemment.
 
 # 16/12/2020
 
