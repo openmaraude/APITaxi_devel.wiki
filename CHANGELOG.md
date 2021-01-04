@@ -31,6 +31,7 @@ Nous avons effectué les changements suivants :
 * Correction du bug : on retourne toujours l'ADS, le chauffeur ou le taxi existant si il existe déjà
 * Suppression des données doublonnées : pour chaque ADS, chauffeur ou taxi, si il existe plusieurs entrées, on ne garde que celle créée en dernier, les doublons sont supprimés
 * Correction des données ayant une référence : pour chaque donnée référençant une donnée supprimée, on met à jour la référence vers la seule qui est gardée.
+* Suppression des données "orphelines" : nous avons supprimé tous les ADS, chauffeurs et véhicules ayant été enregistrés, mais n'étant pas référencés par un taxi.
 
 Concrètement, les changements que vous pourriez remarquer : 
 
