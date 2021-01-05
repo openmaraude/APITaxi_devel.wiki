@@ -8,7 +8,7 @@ Terminologie utilisée dans le changelog :
 
 ***
 
-# Travail en cours
+# 05/01/2021
 
 ## Nettoyage de la base de données, correction des doublons
 
