@@ -8,6 +8,12 @@ Terminologie utilisée dans le changelog :
 
 ***
 
+# Travail en cours
+
+## Authentification requise pour `/zupc`
+
+L'endpoint `/zupc?lon=xx&lat=yy` retourne des informations sur la ZUPC, dont le nombre de taxis actuellement connectés. Cet endpoint requiert désormais de fournir un token d'API valide.
+
 # 05/01/2021
 
 ## Nettoyage de la base de données, correction des doublons
