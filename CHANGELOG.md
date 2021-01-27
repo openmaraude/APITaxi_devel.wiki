@@ -8,7 +8,7 @@ Terminologie utilisée dans le changelog :
 
 ***
 
-# Travail en cours
+# 12/01/2021
 
 ## Authentification requise pour `/zupc`
 
