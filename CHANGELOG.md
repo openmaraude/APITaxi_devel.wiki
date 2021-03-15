@@ -8,6 +8,16 @@ Terminologie utilisée dans le changelog :
 
 ***
 
+# 15/03/2021
+
+* L'endpoint `GET /users` permet aux managers de flotte de lister les comptes en gestion.
+* `PUT /hails/:id et PUT /taxis/:id`: une erreur était retournée lorsque les données envoyées étaient vides (`{"data": []}`). Le problème a été réglé.
+* `PUT /users/:id`: possibilité de modifier son mot de passe.
+* Pagination: les endpoints paginés exposent désormais le champ `per_page`, qui contient le nombre de résultats maximum pour chaque page.
+* `GET /hails`: possibilité de filtrer partiellement par id, status, date, opérateur, applicatif client ou taxi.
+* Ajout de `GET /taxis/all` pour lister tous les taxis d'un opérateur.
+* Ajout du header `X-Logas`: un manager de flotte peut spécifier le header `X-Logas` afin de se connecter en tant que le compte en gestion.
+
 # 12/01/2021
 
 ## Authentification requise pour `/zupc`
