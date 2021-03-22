@@ -18,7 +18,7 @@ Terminologie utilisée dans le changelog :
 * Ajout de `GET /taxis/all` pour lister tous les taxis d'un opérateur.
 * Ajout du header `X-Logas`: un manager de flotte peut spécifier le header `X-Logas` afin de se connecter en tant que le compte en gestion.
 * Suppression du champ inutilisé `internal_id` pour décrire un véhicule.
-* Ajout d'un endpoint `POST /geotaxi/` pour envoyer la position des taxis par lot (jusqu'à 50 par requête), documentation disponible sur la nouvelle console.
+* Ajout d'un endpoint `POST /geotaxi/` pour envoyer la position des taxis par lot (jusqu'à 50 par requête) en remplacement du serveur UDP, documentation disponible sur la nouvelle console.
 
 # 12/01/2021
 
