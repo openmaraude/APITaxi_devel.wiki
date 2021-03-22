@@ -8,7 +8,7 @@ Terminologie utilisée dans le changelog :
 
 ***
 
-# 15/03/2021
+# 22/03/2021
 
 * L'endpoint `GET /users` permet aux managers de flotte de lister les comptes en gestion.
 * `PUT /hails/:id et PUT /taxis/:id`: une erreur était retournée lorsque les données envoyées étaient vides (`{"data": []}`). Le problème a été réglé.
