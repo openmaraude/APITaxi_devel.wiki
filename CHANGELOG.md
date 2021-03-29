@@ -8,6 +8,10 @@ Terminologie utilisée dans le changelog :
 
 ***
 
+# 29/03/2021
+
+* Une nouvelle version console est disponible sur [console.api.taxi](https://console.api.taxi) et [dev.api.taxi](https://console.dev.api.taxi). Elle a été entièrement réécrite afin de nous permettre des évolutions futures pour aisées.
+
 # 22/03/2021
 
 * L'endpoint `GET /users` permet aux managers de flotte de lister les comptes en gestion.
