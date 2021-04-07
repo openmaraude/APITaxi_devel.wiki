@@ -11,7 +11,7 @@ Terminologie utilisée dans le changelog :
 # 07/04/2021
 
 * Ajout d'un lien vers le [formulaire de demande d'accès](https://api.gouv.fr/les-api/le-taxi/demande-acces) sur la page de login.
-* La console présente un nouveau tableau de bord, disponible pour les applicatifs client, afin d'afficher les taxis en ligne autour d'un point. L'interface est disponible sur [https://console.api.taxi/dashboards/map](https://console.api.taxi/dashboards/map) et [https://console.dev.api.taxi/dashboards/map](https://console.dev.api.taxi/dashboards/map).
+* La console présente un nouveau tableau de bord pour afficher les taxis en ligne autour d'un point. L'interface est disponible sur [https://console.api.taxi/dashboards/map](https://console.api.taxi/dashboards/map) et [https://console.dev.api.taxi/dashboards/map](https://console.dev.api.taxi/dashboards/map). Les applicatifs client peuvent voir tous les taxis disponibles. Les applicatifs chauffeur peuvent voir uniquement les taxis qu'ils ont enregistrés.
 
 # 29/03/2021
 
