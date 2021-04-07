@@ -14,6 +14,7 @@ Terminologie utilisée dans le changelog :
 * La console présente un nouveau tableau de bord pour afficher les taxis en ligne autour d'un point. L'interface est disponible sur [https://console.api.taxi/dashboards/map](https://console.api.taxi/dashboards/map) et [https://console.dev.api.taxi/dashboards/map](https://console.dev.api.taxi/dashboards/map). Les applicatifs client peuvent voir tous les taxis disponibles. Les applicatifs chauffeur peuvent voir uniquement les taxis qu'ils ont enregistrés.
 * La liste des taxis de l'opérateur affiche la ville de l'autorisation de stationnement au lieu du simple code INSEE.
 * Documentation du nouveau point d'accès `/geotaxi/` pour remonter la géolocalisation des taxis de l'opérateur.
+* Bugfix: le tableau de bord "taxis enregistrés" accessible pour les applicatifs chauffeur ne pouvait afficher que la première page du tableau.
 
 # 29/03/2021
 
