@@ -8,6 +8,10 @@ Terminologie utilisée dans le changelog :
 
 ***
 
+# 12/04/2021
+
+* Console: le tableau de bord "taxis en ligne" a un nouveau bouton "chercher une adresse" afin de localiser la carte simplement à une adresse donnée.
+
 # 07/04/2021
 
 * Console: ajout d'un lien vers le [formulaire de demande d'accès](https://api.gouv.fr/les-api/le-taxi/demande-acces) sur la page de login.
