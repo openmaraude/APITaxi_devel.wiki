@@ -8,6 +8,10 @@ Terminologie utilisée dans le changelog :
 
 ***
 
+# 13/04/2021
+
+* API: Correction d'un bug empêchant un opérateur de voir tous ses taxis dans le cercle affiché sur la carte.
+
 # 12/04/2021
 
 * Console: le tableau de bord "taxis en ligne" a un nouveau bouton "chercher une adresse" afin de localiser la carte simplement à une adresse donnée.
