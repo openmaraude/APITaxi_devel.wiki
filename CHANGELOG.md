@@ -8,6 +8,11 @@ Terminologie utilisée dans le changelog :
 
 ***
 
+# 14/04/2021
+
+* Console: les applicatifs clients ont désormais accès à un tableau de bord "courses par utilisateur", qui présentent les sessions utilisateurs.
+* Console: les applicatifs chauffeurs peuvent désormais voir le nombre de leurs chauffeurs connectés dans une ZUPC dans le tableau de bord "taxis en ligne".
+
 # 13/04/2021
 
 * API: Correction d'un bug empêchant un opérateur de voir tous ses taxis dans le cercle affiché sur la carte.
