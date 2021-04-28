@@ -8,6 +8,10 @@ Terminologie utilisée dans le changelog :
 
 ***
 
+# 28/04/2021
+
+* Ajout d'un endpoint `/zupc/live` qui liste les différentes ZUPC et le nombre de taxis connectés.
+
 # 14/04/2021
 
 * Console: les applicatifs clients ont désormais accès à un tableau de bord "courses par utilisateur", qui présentent les sessions utilisateurs.
