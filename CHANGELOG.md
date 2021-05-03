@@ -10,7 +10,7 @@ Terminologie utilisée dans le changelog :
 
 # 03/05/2021
 
-* L'endpoint `GET /hails` accepte désormais un paramètre `?customer_id`.
+* L'endpoint `GET /hails` affiche désormais le customer_id, et accepte le filtre `?customer_id`.
 
 # 28/04/2021
 
