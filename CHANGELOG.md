@@ -8,6 +8,10 @@ Terminologie utilisée dans le changelog :
 
 ***
 
+# 03/05/2021
+
+* L'endpoint `GET /hails` accepte désormais un paramètre `?customer_id`.
+
 # 28/04/2021
 
 * Ajout d'un endpoint `/zupc/live` qui liste les différentes ZUPC et le nombre de taxis connectés.
