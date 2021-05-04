@@ -8,6 +8,10 @@ Terminologie utilisée dans le changelog :
 
 ***
 
+# 04/05/2021
+
+* Le dashboard "courses" de la console permet désormais d'accéder aux détails d'une course, et de lister les transitions d'état afin de faciliter le debug de vos applications.
+
 # 03/05/2021
 
 * L'endpoint `GET /hails` affiche désormais le customer_id, et accepte le filtre `?customer_id`.
