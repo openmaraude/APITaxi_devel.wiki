@@ -8,6 +8,18 @@ Terminologie utilisée dans le changelog :
 
 ***
 
+# 15/06/2021
+
+* Mise à jour des schémas de la documentation, à nouveau en phase avec l'API.
+
+# 02/06/2021
+
+* Changement de quelques exemples de la documentation pour des valeurs plus réalistes.
+
+# 31/05/2021
+
+* Liens directs (ancres) sur les sous-sections de la documentation d'intégration.
+
 # 04/05/2021
 
 * Le dashboard "courses" de la console permet désormais d'accéder aux détails d'une course, et de lister les transitions d'état afin de faciliter le debug de vos applications.
