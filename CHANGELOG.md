@@ -8,6 +8,10 @@ Terminologie utilisée dans le changelog :
 
 ***
 
+# 05/07/2021
+
+* API: l'endpoint `POST /vehicles` utilisé par les applicatifs chauffeurs accepte les paramètres `engine`, `horodateur`, `taximetre` et `engine`. Une erreur 500 était retournée suite à de récentes modifications lorsque ces champs étaient à `null`. L'erreur est corrigée, il est désormais possible de fournir le champ à `null`.
+
 # 15/06/2021
 
 * Mise à jour des schémas de la documentation, à nouveau en phase avec l'API.
