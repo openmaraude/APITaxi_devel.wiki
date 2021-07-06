@@ -8,6 +8,10 @@ Terminologie utilisée dans le changelog :
 
 ***
 
+# 06/07/2021
+
+* API: les applicatifs clients peuvent désormais récupérer la localisation d'un taxi dès l'émission d'un hail *via* `GET /hails/:id`, et non plus uniquement à partir du moment de l'acceptation de la part du taxi. Cette demande a été effectuée par un des partenaires afin de rétablir un ancien comportement supprimé il y a plusieurs mois. Nous ne considérons pas qu'il est problématique de fournir la géolocalisation du taxi via cet endpoint même avant l'acceptation de la course par le chauffeur, car celle-ci est quoi qu'il en soit disponible via `GET /taxis` à tout moment.
+
 # 05/07/2021
 
 * API: l'endpoint `POST /vehicles` utilisé par les applicatifs chauffeurs accepte les paramètres `engine`, `horodateur`, `taximetre` et `engine`. Une erreur 500 était retournée suite à de récentes modifications lorsque ces champs étaient à `null`. L'erreur est corrigée, il est désormais possible de fournir le champ à `null`.
