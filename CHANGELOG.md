@@ -8,6 +8,10 @@ Terminologie utilisée dans le changelog :
 
 ***
 
+# 02/08/2021
+
+* Console : première mise à jour de la section documentation. Dans les semaines à venir, la documentation sera entièrement réorganisée en quatre sections : les **tutoriels** à suivre pour créer simplement une application, les **guides thématiques** qui fournissent des explications de base, la **documentation de référence** qui détaille de manière exhaustive les fonctionnalités de l'API et les **guides pratiques** qui donnent des exemples à appliquer pour répondre à des problèmes spécifiques.
+
 # 06/07/2021
 
 * API: les applicatifs clients peuvent désormais récupérer la localisation d'un taxi dès l'émission d'un hail *via* `GET /hails/:id`, et non plus uniquement à partir du moment de l'acceptation de la part du taxi. Cette demande a été effectuée par un des partenaires afin de rétablir un ancien comportement supprimé il y a plusieurs mois. Nous ne considérons pas qu'il est problématique de fournir la géolocalisation du taxi via cet endpoint même avant l'acceptation de la course par le chauffeur, car celle-ci est quoi qu'il en soit disponible via `GET /taxis` à tout moment.
