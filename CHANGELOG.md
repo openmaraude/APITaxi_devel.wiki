@@ -8,9 +8,14 @@ Terminologie utilisée dans le changelog :
 
 ***
 
+# 16/11/2021
+
+* API : il est maintenant possible de changer le [rayon de visibilité d'un taxi](https://console.api.taxi/documentation/topic_guides/radius).
+* Console : la documentation continue de s'enrichir avec des [guides thématiques](https://console.api.taxi/documentation/topic_guides).
+
 # 02/08/2021
 
-* Console : première mise à jour de la section documentation. Dans les semaines à venir, la documentation sera entièrement réorganisée en quatre sections : les **tutoriels** à suivre pour créer simplement une application, les **guides thématiques** qui fournissent des explications de base, la **documentation de référence** qui détaille de manière exhaustive les fonctionnalités de l'API et les **guides pratiques** qui donnent des exemples à appliquer pour répondre à des problèmes spécifiques.
+* Console : première mise à jour de la section documentation. Dans les semaines à venir, la documentation sera entièrement réorganisée en quatre sections : les [tutoriels](https://console.api.taxi/documentation/tutorials) à suivre pour créer simplement une application, les [guides thématiques](https://console.api.taxi/documentation/topic_guides) qui fournissent des explications de base, la [documentation de référence](https://console.api.taxi/documentation/reference_guides) qui détaille de manière exhaustive les fonctionnalités de l'API et les [guides pratiques](https://console.api.taxi/documentation/howto_guides) qui donnent des exemples à appliquer pour répondre à des problèmes spécifiques.
 
 # 06/07/2021
 
