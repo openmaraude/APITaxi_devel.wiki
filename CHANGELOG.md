@@ -8,6 +8,14 @@ Terminologie utilisée dans le changelog :
 
 ***
 
+# 06/01/2022
+
+* API : ajout d'un endpoint `/towns` qui expose la liste des communes utilisées par l'API pour valider l'inscription des taxis.
+
+# 05/01/2022
+
+* Documentation : tutoriaux opérateur et application chauffeur (et leurs projets de démo).
+
 # 16/11/2021
 
 * API : il est maintenant possible de changer le [rayon de visibilité d'un taxi](https://console.api.taxi/documentation/topic_guides/radius).
