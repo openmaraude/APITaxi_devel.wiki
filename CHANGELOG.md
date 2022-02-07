@@ -8,6 +8,14 @@ Terminologie utilisée dans le changelog :
 
 ***
 
+# 07/02/2022
+
+* Intégration : Créer un taxi de test dans une commune de son choix
+
+# 26/01/2022
+
+* Mise à jour de la liste des communes au 1er janvier 2022
+
 # 06/01/2022
 
 * API : ajout d'un endpoint `/towns` qui expose la liste des communes utilisées par l'API pour valider l'inscription des taxis.
