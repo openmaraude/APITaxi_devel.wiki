@@ -8,6 +8,35 @@ Terminologie utilisée dans le changelog :
 
 ***
 
+# 24/03/2022
+
+* Ajout d'un bouton pour positionner un taxi ou un client de test à une adresse donnée dans le simulateur.
+
+# 15/03/2022
+
+* Changement interne pour simplifier la documentation et l'usage de l'API sans casser la compatibilité chez les partenaires historiques.
+
+# 14/03/2022
+
+* Correction d'un bug sur la validation de l'en-tête HTTP dans la section "mon compte" quand on n'utilise pas cette fonctionnalité.
+
+# 07/03/2022
+
+* Documentation sur le comportement quand on POST une ressource existante.
+* Refonte du Swagger : les champs obsolètes sont marqués comme tel, les champs ignorés à l'étape de la création ou de l'édition sont cachés dans la documentation correspondante, et indication de quel endpoint est pour quel acteur (opérateur ou client).
+
+# 21/02/2022
+
+* Restauration temporaire des champs à usage interne que des partenaires historiques ont utilisé, puisque Swagger les exposait sans distinction.
+
+# 17/02/2022
+
+* Renforcement des contrôles sur les requêtes de l'API : rejet de valeurs vides, de champs à usage interne, validation stricte des coordonnées WSG 84 et vérification de la conformité HTTP de l'en-tête déclarée dans "mon compte".
+
+# 10/02/2022
+
+* L'API fait maintenant un minimum de vérifications sur l'immatriculation et peut rejeter des valeurs de test trop fantaisistes.
+
 # 07/02/2022
 
 * Intégration : Créer un taxi de test dans une commune de son choix
