@@ -8,6 +8,11 @@ Terminologie utilisée dans le changelog :
 
 ***
 
+# 07/04/2022
+
+* Documentation sur le déroulé d'une course et diagnostic d'un taxi manquant.
+* La doc legacy a été remplacée pour de bon.
+
 # 24/03/2022
 
 * Ajout d'un bouton pour positionner un taxi ou un client de test à une adresse donnée dans le simulateur.
