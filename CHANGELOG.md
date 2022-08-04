@@ -8,6 +8,10 @@ Terminologie utilisée dans le changelog :
 
 ***
 
+# 05/07/2022
+
+* Le numéro de téléphone du client est caché tant qu'il n'a pas confirmé sa demande de prise en charge.
+
 # 07/04/2022
 
 * Documentation sur le déroulé d'une course et diagnostic d'un taxi manquant.
