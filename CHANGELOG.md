@@ -8,6 +8,10 @@ Terminologie utilisée dans le changelog :
 
 ***
 
+# 25/08/2022
+
+* Les courses ne sont plus visibles après deux mois.
+
 # 05/07/2022
 
 * Le numéro de téléphone du client est caché tant qu'il n'a pas confirmé sa demande de prise en charge.
