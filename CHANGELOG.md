@@ -8,6 +8,18 @@ Terminologie utilisée dans le changelog :
 
 ***
 
+# 7/11
+
+* Montée de version des images de dev et prod à Ubuntu 22.04 (sans impact sur l'API).
+
+# 5/10/2022
+
+* Mise en place de statistiques d'activité (sans impact sur l'API).
+
+# 13/09/2022
+
+* Affichage des taxis sous un nom d'opérateur neutre (non encore activé en prod).
+
 # 25/08/2022
 
 * Les courses ne sont plus visibles après deux mois.
