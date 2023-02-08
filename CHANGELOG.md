@@ -8,7 +8,11 @@ Terminologie utilisée dans le changelog :
 
 ***
 
-# 7/11
+# 8/2/2023
+
+* Ajout d'un champ "pmr" pour les véhicules homologués. Le champ "special_need_vehicule" n'a jamais été clair dans son usage, et il est maintenant obsolète (toujours utilisable mais masqué).
+
+# 7/11/2022
 
 * Montée de version des images de dev et prod à Ubuntu 22.04 (sans impact sur l'API).
 
@@ -26,7 +30,8 @@ Terminologie utilisée dans le changelog :
 
 # 05/07/2022
 
-* Le numéro de téléphone du client est caché tant qu'il n'a pas confirmé sa demande de prise en charge.
+* Les numéros de téléphone sont cachés tant que les deux parties n'ont pas confirmé leur accord.
+  L'objet Hail affiche les vrais numéros de téléphone ensuite.
 
 # 07/04/2022
 
